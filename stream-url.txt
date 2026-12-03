@@ -1,1 +1,1 @@
-https://cart-funny-cohen-announces.trycloudflare.com/dalia.mp3
+https://api.trycloudflare.com/dalia.mp3
